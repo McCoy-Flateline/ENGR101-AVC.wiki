@@ -39,3 +39,49 @@
         </tr>
     </tbody>
 </table>
+
+<table>
+    <thead>
+        <tr>
+            <th colspan=2>Meeting Minutes for 07/06/2020</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td colspan=><b>Time</b></td>
+            <td colspan=1>2:01pm to 2:43pm</td>
+        </tr>
+        <tr>
+            <td colspan=1><b>Present</b></td>
+            <td colspan=1>Ella Tait, Elliot Rose, Selby Dasent & Deepkrsna Arora</td>
+        </tr>
+        <tr>
+            <td colspan=1><b>Absent</b></td>
+            <td colspan=1>None</td>
+        </tr>
+        <tr>
+            <td colspan=1><b>Medium</b></td>
+            <td colspan=1>Zoom Video Call</td>
+        </tr>
+        <tr>
+            <td colspan=1><b>Objective</b></td>
+            <td colspan=1>Progress Report</td>
+        </tr>
+        <tr>
+            <td colspan=1><b>Progress</b></td>
+            <td colspan=1>
+                - Deepkrsna, Selby & Ella - Installed SFML and got the program running <br>
+                - Deepkrsna - Started work on Core for ImageProcessor class
+            </td>
+        </tr>
+        <tr>
+            <td colspan=1><b>Key Points</b></td>
+            <td colspan=1>
+                - Where is everyone at with their tasks? <br> &nbsp;&nbsp;&nbsp;&nbsp; > Most of us have set up SFML and are ready to start working on the project <br>
+                - What is the desired output from the ImageProcessor class to the RobotMovement class? <br> &nbsp;&nbsp;&nbsp;&nbsp; > Motor Speed <br>
+                - When is the next meeting? <br> &nbsp;&nbsp;&nbsp;&nbsp; > Thursday 11/06/20 <br>
+                - What does everyone plan to achieve before the next meeting? <br> &nbsp;&nbsp;&nbsp;&nbsp; > Start work on / complete the Core aspect <br>
+            </td>
+        </tr>
+    </tbody>
+</table>
