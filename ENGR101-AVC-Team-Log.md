@@ -85,3 +85,50 @@
         </tr>
     </tbody>
 </table>
+
+<table>
+    <thead>
+        <tr>
+            <th colspan=2>Meeting Minutes for 11/06/2020</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td colspan=><b>Time</b></td>
+            <td colspan=1>4:06pm to 4:26pm</td>
+        </tr>
+        <tr>
+            <td colspan=1><b>Present</b></td>
+            <td colspan=1>Ella Tait, Selby Dasent & Deepkrsna Arora</td>
+        </tr>
+        <tr>
+            <td colspan=1><b>Absent</b></td>
+            <td colspan=1>Elliot Rose</td>
+        </tr>
+        <tr>
+            <td colspan=1><b>Medium</b></td>
+            <td colspan=1>Facebook Video Call</td>
+        </tr>
+        <tr>
+            <td colspan=1><b>Objective</b></td>
+            <td colspan=1>Progress Report</td>
+        </tr>
+        <tr>
+            <td colspan=1><b>Progress</b></td>
+            <td colspan=1>
+                - Ella - Started work on Core for robot movement <br>
+                - Deepkrsna - Submitted ImageProcessor Core for testing
+            </td>
+        </tr>
+        <tr>
+            <td colspan=1><b>Key Points</b></td>
+            <td colspan=1>
+                - What should the output from the ImageProcessor class be for Completion & Challenge? <br> &nbsp;&nbsp;&nbsp;&nbsp; > The direction(s) the robot can go in <br>
+                - How will we know which file is the final version? <br> &nbsp;&nbsp;&nbsp;&nbsp; > We will put "[FINAL]" in the commit message for any finalized files. <br>
+                - How do we plan on dealing with the different parts (Core, Completion & Challenge) <br> &nbsp;&nbsp;&nbsp;&nbsp; > Have the code for each part in the same file. Which section is used will depend on the user input. <br>             
+                - When is the next meeting? <br> &nbsp;&nbsp;&nbsp;&nbsp; > Sunday 13/06/20 <br>
+                - What does everyone plan to achieve before the next meeting? <br> &nbsp;&nbsp;&nbsp;&nbsp; > Finish Core & get started on Completion <br>
+            </td>
+        </tr>
+    </tbody>
+</table>
