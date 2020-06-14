@@ -132,3 +132,52 @@
         </tr>
     </tbody>
 </table>
+
+<table>
+    <thead>
+        <tr>
+            <th colspan=2>Meeting Minutes for 14/06/2020</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td colspan=><b>Time</b></td>
+            <td colspan=1>2:16pm to 2:25pm</td>
+        </tr>
+        <tr>
+            <td colspan=1><b>Present</b></td>
+            <td colspan=1>Elliot Rose, Selby Dasent & Deepkrsna Arora</td>
+        </tr>
+        <tr>
+            <td colspan=1><b>Absent</b></td>
+            <td colspan=1>Ella Rose</td>
+        </tr>
+        <tr>
+            <td colspan=1><b>Medium</b></td>
+            <td colspan=1>Facebook Video Call</td>
+        </tr>
+        <tr>
+            <td colspan=1><b>Objective</b></td>
+            <td colspan=1>Progress Report</td>
+        </tr>
+        <tr>
+            <td colspan=1><b>Progress</b></td>
+            <td colspan=1>
+                - Elliot - Installed SFML and got the program running <br>
+                - Ella - Completed robot movement Core <br>
+                - Selby - Started work on Completion for ImageProcessor <br>
+                - Ella & Elliot - Started on Completion for robot movement <br>
+                - Deepkrsna - Finished ImageProcessor Core <br>
+                - Deepkrsna - Started work on Challenge for ImageProcessor
+            </td>
+        </tr>
+        <tr>
+            <td colspan=1><b>Key Points</b></td>
+            <td colspan=1>
+                - In what form should the ImageProcessor class convey the results to the robot movement file? <br> &nbsp;&nbsp;&nbsp;&nbsp; > To be decided by Ella & Elliot <br>
+                - When is the next meeting? <br> &nbsp;&nbsp;&nbsp;&nbsp; > Tuesday 16/06/20 <br>
+                - What does everyone plan to achieve before the next meeting? <br> &nbsp;&nbsp;&nbsp;&nbsp; > Get most of Completion/Challenge done <br>
+            </td>
+        </tr>
+    </tbody>
+</table>
