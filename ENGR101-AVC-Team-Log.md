@@ -150,7 +150,7 @@
         </tr>
         <tr>
             <td colspan=1><b>Absent</b></td>
-            <td colspan=1>Ella Rose</td>
+            <td colspan=1>Ella Tait</td>
         </tr>
         <tr>
             <td colspan=1><b>Medium</b></td>
@@ -176,6 +176,53 @@
             <td colspan=1>
                 - In what form should the ImageProcessor class convey the results to the robot movement file? <br> &nbsp;&nbsp;&nbsp;&nbsp; > To be decided by Ella & Elliot <br>
                 - When is the next meeting? <br> &nbsp;&nbsp;&nbsp;&nbsp; > Tuesday 16/06/20 <br>
+                - What does everyone plan to achieve before the next meeting? <br> &nbsp;&nbsp;&nbsp;&nbsp; > Get most of Completion/Challenge done <br>
+            </td>
+        </tr>
+    </tbody>
+</table>
+
+<table>
+    <thead>
+        <tr>
+            <th colspan=2>Meeting Minutes for 16/06/2020</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td colspan=><b>Time</b></td>
+            <td colspan=1>1:08pm to 1:17pm</td>
+        </tr>
+        <tr>
+            <td colspan=1><b>Present</b></td>
+            <td colspan=1>Ella Tait, Selby Dasent & Deepkrsna Arora</td>
+        </tr>
+        <tr>
+            <td colspan=1><b>Absent</b></td>
+            <td colspan=1>Elliot Rose</td>
+        </tr>
+        <tr>
+            <td colspan=1><b>Medium</b></td>
+            <td colspan=1>Facebook Video Call</td>
+        </tr>
+        <tr>
+            <td colspan=1><b>Objective</b></td>
+            <td colspan=1>Progress Report</td>
+        </tr>
+        <tr>
+            <td colspan=1><b>Progress</b></td>
+            <td colspan=1>
+                - Ella - Submitted robot movement Core for testing <br>
+                - Ella - Started work on robot movement Completion <br>
+                - Selby - Working on ImageProcessor Completion <br>
+                - Deepkrsna - Working on ImageProcessor Challenge
+            </td>
+        </tr>
+        <tr>
+            <td colspan=1><b>Key Points</b></td>
+            <td colspan=1>
+                - In what form should the ImageProcessor class convey the results for Completion & Challenge to the robot movement file? <br> &nbsp;&nbsp;&nbsp;&nbsp; > Boolean for each direction where true indicates the robot can go in that direction. <br>
+                - When is the next meeting? <br> &nbsp;&nbsp;&nbsp;&nbsp; > Wednesday 17/06/20 <br>
                 - What does everyone plan to achieve before the next meeting? <br> &nbsp;&nbsp;&nbsp;&nbsp; > Get most of Completion/Challenge done <br>
             </td>
         </tr>
