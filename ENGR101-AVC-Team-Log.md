@@ -228,3 +228,50 @@
         </tr>
     </tbody>
 </table>
+
+<table>
+    <thead>
+        <tr>
+            <th colspan=2>Meeting Minutes for 17/06/2020</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td colspan=><b>Time</b></td>
+            <td colspan=1>3:11pm to 3:17pm</td>
+        </tr>
+        <tr>
+            <td colspan=1><b>Present</b></td>
+            <td colspan=1>Elliot Rose, Selby Dasent & Deepkrsna Arora</td>
+        </tr>
+        <tr>
+            <td colspan=1><b>Absent</b></td>
+            <td colspan=1>Ella Tait</td>
+        </tr>
+        <tr>
+            <td colspan=1><b>Medium</b></td>
+            <td colspan=1>Facebook Video Call</td>
+        </tr>
+        <tr>
+            <td colspan=1><b>Objective</b></td>
+            <td colspan=1>Progress Report</td>
+        </tr>
+        <tr>
+            <td colspan=1><b>Progress</b></td>
+            <td colspan=1>
+                - Ella & Elliot - Finished Core for robot movement <br>
+                - Ella & Elliot - Finished most of Completion for robot movement<br>
+                - Selby - Almost finished ImageProcessor Completion <br>
+                - Deepkrsna - Working on ImageProcessor Challenge
+            </td>
+        </tr>
+        <tr>
+            <td colspan=1><b>Key Points</b></td>
+            <td colspan=1>
+                - For Completion, how should the robot deal with dead ends? <br> &nbsp;&nbsp;&nbsp;&nbsp; > When the robot looses the line, make it rotate on the spot until it finds the line. <br>
+                - When is the next meeting? <br> &nbsp;&nbsp;&nbsp;&nbsp; > Thursday 18/06/20 <br>
+                - What does everyone plan to achieve before the next meeting? <br> &nbsp;&nbsp;&nbsp;&nbsp; > Finish Completion and get started on Challenge <br>
+            </td>
+        </tr>
+    </tbody>
+</table>
