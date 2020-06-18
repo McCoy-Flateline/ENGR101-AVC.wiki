@@ -275,3 +275,49 @@
         </tr>
     </tbody>
 </table>
+
+<table>
+    <thead>
+        <tr>
+            <th colspan=2>Meeting Minutes for 18/06/2020</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td colspan=><b>Time</b></td>
+            <td colspan=1>1:05pm to 1:15pm</td>
+        </tr>
+        <tr>
+            <td colspan=1><b>Present</b></td>
+            <td colspan=1>Ella Tait, Selby Dasent & Deepkrsna Arora</td>
+        </tr>
+        <tr>
+            <td colspan=1><b>Absent</b></td>
+            <td colspan=1>Elliot Rose</td>
+        </tr>
+        <tr>
+            <td colspan=1><b>Medium</b></td>
+            <td colspan=1>Zoom Video Call</td>
+        </tr>
+        <tr>
+            <td colspan=1><b>Objective</b></td>
+            <td colspan=1>Progress Report</td>
+        </tr>
+        <tr>
+            <td colspan=1><b>Progress</b></td>
+            <td colspan=1>
+                - Ella - Almost finished robot movement Completion <br>
+                - Selby - Finished ImageProcessor Completion <br>
+                - Deepkrsna - Finished ImageProcessor Challenge
+            </td>
+        </tr>
+        <tr>
+            <td colspan=1><b>Key Points</b></td>
+            <td colspan=1>
+                - How to determine which map is being used? <br> &nbsp;&nbsp;&nbsp;&nbsp; > Ask for user input <br>
+                - When is the next meeting? <br> &nbsp;&nbsp;&nbsp;&nbsp; > Friday 19/06/20 <br>
+                - What does everyone plan to achieve before the next meeting? <br> &nbsp;&nbsp;&nbsp;&nbsp; > Finish Completion & Challenge and merge them into a single file <br>
+            </td>
+        </tr>
+    </tbody>
+</table>
